@@ -199,8 +199,7 @@
       "source_path": "winrt-related-src/schemas/appinstallerschema/element-force-update-from-any-version.md",
       "redirect_url": "/uwp/schemas/appinstallerschema/element-s4-forceupdatefromanyversion.md",
       "redirect_document_id": false
-    }
-    ,
+    },
     {
       "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap3-filetypeassociations.md",
       "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap3-filetypeassociation",
@@ -254,6 +253,591 @@
     {
       "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-desktop-startuptasks.md",
       "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-desktop-startuptask",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-mobile-aowapp-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/schema-root",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-mobile-capability-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/schema-root",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-mobile-extension-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/schema-root",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-mobile-mobilemultiscreenproperties-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/schema-root",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap3-appextension-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap3-appextension",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap3-appextensionhost-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap3-appextensionhost",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap3-appointmentdataprovider-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap3-appointmentdataprovider",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap3-appservice-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap3-appservice",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap3-appurihandler-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap3-appurihandler",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap3-capability-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap3-capability",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap3-contactdataprovider-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap3-contactdataprovider",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap3-emaildataprovider-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap3-emaildataprovider",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap3-extension-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap3-extension",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap3-host-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap3-host",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap3-mainpackagedependency-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap3-mainpackagedependency",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap3-name-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap3-name",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap3-properties-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap3-properties",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap3-visualelements-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap3-visualelements",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-rescap2-extension-manual.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-rescap2-extension",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-exe-aspect.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-aspect",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-surrogate-aspect.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-aspect",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-exe-conversion.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-conversion",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-surrogate-conversion.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-conversion",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-exe-dataformat.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-dataformat",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-surrogate-dataformat.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-dataformat",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-exe-dataformats.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-dataformats",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-surrogate-dataformats.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-dataformats",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-exe-defaulticon.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-defaulticon",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-surrogate-defaulticon.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-defaulticon",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-exe-implementedcategories.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-implementedcategories",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-surrogate-implementedcategories.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-implementedcategories",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-exe-implementedcategory.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-implementedcategory",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-surrogate-implementedcategory.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-implementedcategory",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-exe-miscstatus.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-miscstatus",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-surrogate-miscstatus.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-miscstatus",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-exe-readable.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-readable",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-surrogate-readable.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-readable",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-exe-readwritable.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-readwritable",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-surrogate-readwritable.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-readwritable",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-exe-toolboxbitmap32.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-toolboxbitmap32",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-surrogate-toolboxbitmap32.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-toolboxbitmap32",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-exe-verb.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-verb",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-surrogate-verb.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-verb",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-exe-verbs.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-verbs",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-surrogate-verbs.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-verbs",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-exe-rformat.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-format",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-surrogate-rformat.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-format",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-exe-rwformat.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-format",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-com-surrogate-rwformat.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-com-format",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-activatableclass.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-activatableclass",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-activatableclassattribute.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-activatableclassattribute",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-application.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-application",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-applications.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-applications",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-arguments.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-arguments",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-backgroundtasks.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-backgroundtasks",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-capabilities.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-capabilities",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-capability.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-capability",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-certificate.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-certificate",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-certificates.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-certificates",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-dependencies.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-dependencies",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-description.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-description",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-device.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-device",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-devicecapability.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-devicecapability",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-displayname.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-displayname",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-extension.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-extension",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-folder.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-folder",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-framework.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-framework",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-function.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-function",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-identity.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-identity",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-inprocessserver.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-inprocessserver",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-instancing.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-instancing",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-interface.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-interface",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-logo.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-logo",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-outofprocessserver.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-outofprocessserver",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-package.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-package",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-packagedependency.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-packagedependency",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-path.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-path",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-properties.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-properties",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-proxystub.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-proxystub",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-publishercachefolders.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-publishercachefolders",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-publisherdisplayname.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-publisherdisplayname",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-resource.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-resource",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-resourcepackage.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-resourcepackage",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-resources.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-resources",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-selectioncriteria.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-selectioncriteria",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-targetdevicefamily.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-targetdevicefamily",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-task.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-task",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-trustflags.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-trustflags",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-1-activatableclass.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-outofprocessserver-activatableclass",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-1-extensions.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-application-extensions",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-1-path.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-outofprocessserver-path",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-1-uap-supportedfiletypes.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-sharetarget-supportedfiletypes",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-2-uap-supportedfiletypes.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-fileopenpicker-supportedfiletypes",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-desktop2-package-extension.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-desktop2-extension",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-desktop6-package-extension.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-desktop6-extension",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-desktop7-package-extension.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-desktop7-extension",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap6-package-extension.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap6-extension",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap8-package-extension.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap8-extension",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap10-package-extension.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap10-extension",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-f-extension.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-package-extension",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-1-extension.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-application-extension",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-1-activatableclassattribute.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-activatableclassattribute",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-2-path.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-f-path",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-1-uap-displayname.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-displayname",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-1-uap-logo.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-logo",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-1-uap-launchaction.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-autoplaydevice-launchaction",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-2-uap-launchaction.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-appointmentsproviderlaunchactions-launchaction",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap-launchaction.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-autoplaycontent-launchaction",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap-filetype.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-filetypeassociation-filetype",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-3-uap-supportedfiletypes.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-filesavepicker-supportedfiletypes",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-1-uap-filetype.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-sharetarget-filetype",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-2-uap-filetype.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-sharetarget-filetype",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-3-uap-filetype.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-sharetarget-filetype",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-1-uap-supportsanyfiletype.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-supportsanyfiletype",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-2-uap-supportsanyfiletype.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-supportsanyfiletype",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap-fileopenpicker-supportedfiletypes.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-sharetarget-supportedfiletypes",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "winrt-related-src/schemas/appxpackage/uapmanifestschema/element-uap-filesavepicker-supportedfiletypes.md",
+      "redirect_url": "/uwp/schemas/appxpackage/uapmanifestschema/element-uap-sharetarget-supportedfiletypes",
       "redirect_document_id": false
     }
   ]

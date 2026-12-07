@@ -1,4 +1,4 @@
-﻿---
+---
 title: desktop7:Shortcut
 description: Creates a shortcut to a file.
 ms.date: 10/15/2021
@@ -13,17 +13,12 @@ Creates a shortcut to a file.
 
 ## Element hierarchy
 
-[\<Package\>](element-package.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[\<Applications\>](element-applications.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;[\<Application\>](element-application.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;[\<Extensions\>](element-1-extensions.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;[\<desktop7:Extension\>](element-desktop7-extension.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;**\<desktop7:Shortcut\>**
+**[`<Package>`](element-f-package.md)**  
+&nbsp;&nbsp;&nbsp;└─ [`<Applications>`](element-f-applications.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<Application>`](element-f-application.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<Extensions>`](element-f-application-extensions.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<desktop7:Extension>`](element-desktop7-extension.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ **`<desktop7:Shortcut>`**  
 
 ## Syntax
 
@@ -81,13 +76,13 @@ The *File* path format is a path relative to one of the following constants that
 | Constant | Directory |
 |----------|-----------|
 | Common Programs | C:\ProgramData\Microsoft\Windows\Start Menu\Programs |
-| Programs | C:\Users\<username>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs |
-| Desktop | C:\Users\<username>\Desktop |
+| Programs | C:\Users\\<username>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs |
+| Desktop | C:\Users\\<username>\Desktop |
 
-So, for example the following value for *File* creates a shortcut with the path `C:\Users\<username>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Subfolder\Shortcut.exe.lnk`.
+So, for example the following value for *File* creates a shortcut with the path `C:\Users\<username>\Desktop\Shortcut.lnk`.
 
 ```xml
-File="$$(Programs)\Subfolder\Shortcut.exe.lnk"
+File="$(Desktop)\Shortcut.lnk"
 ```
 
 ## Requirements

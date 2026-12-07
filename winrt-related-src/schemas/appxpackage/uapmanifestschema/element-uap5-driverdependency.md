@@ -4,6 +4,7 @@ title: uap5:DriverDependency
 keywords: windows 10, uwp, schema, package manifest, driver dependency
 ms.topic: reference
 ms.date: 10/10/2017
+no-loc: [Package, Dependencies, uap5:DriverDependency]
 ---
 
 # uap5:DriverDependency
@@ -12,11 +13,9 @@ Contains the driver constraint information for a UWP app. If `DriverDependency` 
 
 ## Element hierarchy
 
-[\<Package\>](element-package.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[\<Dependencies\>](element-dependencies.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;**\<uap5:DriverDependency\>**
+**[`<Package>`](element-f-package.md)**  
+&nbsp;&nbsp;&nbsp;└─ [`<Dependencies>`](element-f-dependencies.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ **`<uap5:DriverDependency>`**  
 
 ## Syntax
 
@@ -49,7 +48,7 @@ None
 
 | Parent element | Description |
 |-|-|
-| [Dependencies](element-dependencies.md) | Declares other packages that a package depends on to complete its software. |
+| [Dependencies](element-f-dependencies.md) | Declares other packages that a package depends on to complete its software. |
 
 ## Remarks
 

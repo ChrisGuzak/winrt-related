@@ -4,7 +4,8 @@ title: heap:HeapPolicy
 keywords: windows 10, schema, package manifest
 ms.topic: reference
 ms.date: 09/06/2022
-ms.custom: 
+ms.custom:
+no-loc: [Package, Properties, heap:HeapPolicy]
 ---
 
 # heap:HeapPolicy
@@ -12,16 +13,13 @@ ms.custom:
 Allows packaged apps to request a heap profile that has performance and behavior characteristics consistent with that of the legacy NT heap.
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;[\<Applications\>](element-applications.md)
+&nbsp;&nbsp;&nbsp;&nbsp;[\<Applications\>](element-f-applications.md)
 
 ## Element hierarchy
 
-[\<Package\>](element-package.md)
-
-
-&nbsp;&nbsp;[\<Properties\>](element-properties.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp;**\<heap:HeapPolicy\>**
+**[`<Package>`](element-f-package.md)**  
+**[`<Properties>`](element-f-properties.md)**  
+&nbsp;&nbsp;&nbsp;└─ **`<heap:HeapPolicy>`**  
 
 ## Syntax
 
@@ -37,7 +35,7 @@ Allows packaged apps to request a heap profile that has performance and behavior
 |-----------|-------------|-----------|----------|
 | type | Specifies the requested heap type. | A string value that can be one of the following: "win32Compatible", "default" | No |
 
-### Child Elements
+### Child elements
 
 None.
 
@@ -45,7 +43,7 @@ None.
 
 | Parent Element | Description |
 |---------------|-------------|
-| [Properties](element-properties.md) | Defines additional metadata about the package including attributes that describe how the package appears to users  |
+| [Properties](element-f-properties.md) | Defines additional metadata about the package including attributes that describe how the package appears to users  |
 
 ## Remarks
 

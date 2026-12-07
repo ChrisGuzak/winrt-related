@@ -4,7 +4,8 @@ title: uap4:Capability
 description: Declares a capability required by a package.
 ms.date: 04/05/2017
 ms.topic: reference
-keywords: windows 10, uwp, schema, manifest, desktop, extension 
+keywords: windows 10, uwp, schema, manifest, desktop, extension
+no-loc: [Package, Capabilities, uap4:Capability]
 ---
 
 # uap4:Capability
@@ -13,11 +14,9 @@ Declares a capability required by a package.
 
 ## Element hierarchy
 
-[\<Package\>](element-package.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[\<Capabilities\>](element-capabilities.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;**\<uap4:Capability\>**
+**[`<Package>`](element-f-package.md)**  
+&nbsp;&nbsp;&nbsp;└─ [`<Capabilities>`](element-f-capabilities.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ **`<uap4:Capability>`**  
 
 ## Syntax
 
@@ -40,7 +39,7 @@ None.
 
 | Parent element | Description |
 |-|-|
-| [Capability](element-capabilities.md) | Declares the access to protected user resources that the package requires. |
+| [Capability](element-f-capabilities.md) | Declares the access to protected user resources that the package requires. |
 
 ## Requirements
 

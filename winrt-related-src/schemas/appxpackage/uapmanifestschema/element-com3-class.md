@@ -4,6 +4,7 @@ description: Defines a ServiceServer class registration.
 ms.date: 04/04/2020
 ms.topic: reference
 keywords: windows 10, uwp, schema, manifest, com
+no-loc: [Package, Applications, Application, Extensions, com2:Extension, com3:Class]
 ---
 
 # com3:Class (in ServiceServer)
@@ -12,21 +13,12 @@ Defines a class registration in a COM server hosted in a Windows service that is
 
 ## Element hierarchy
 
-[\<Package\>](element-package.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[\<Applications\>](element-applications.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;[\<Application\>](element-application.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;[\<Extensions\>](element-1-extensions.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;[\<com2:Extension\>](element-com2-extension.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;[com2:ComServer](element-com2-comserver.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;[com3:ServiceServer](element-com3-serviceserver.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;**\<com3:Class\>**
+**[`<Package>`](element-f-package.md)**  
+&nbsp;&nbsp;&nbsp;└─ [`<Applications>`](element-f-applications.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<Application>`](element-f-application.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<Extensions>`](element-f-application-extensions.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<com2:Extension>`](element-com2-extension.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ **`<com3:Class>`**  
 
 ## Syntax
 
@@ -53,8 +45,7 @@ Defines a class registration in a COM server hosted in a Windows service that is
 </com3:Class>
 ```
 
-## Key
-
+### Key
 `?`    optional (zero or one)
 
 ## Attributes and elements
@@ -76,13 +67,13 @@ Defines a class registration in a COM server hosted in a Windows service that is
 
 | Child element | Description |
 |-|-|
-| [ImplementedCategories](element-com-exe-implementedcategories.md) | Specifies categories implemented by the class. |
-| [Conversion](element-com-exe-conversion.md) | Specifies the read/write permissions of a class. |
-| [DataFormats](element-com-exe-dataformats.md) | Specifies the default and main data formats supported. |
-| [MiscStatus](element-com-exe-miscstatus.md) | Specifies how to create and display an object. |
-| [Verbs](element-com-exe-verbs.md) | Specifies the verbs to be registered for an application. |
-| [DefaultIcon](element-com-exe-defaulticon.md) | Provides default icon information for iconic presentations of objects. |
-| [ToolboxBitmap32](element-com-exe-toolboxbitmap32.md) | Identifies the module name and resource ID for a 16 x 16 bitmap to use for the face of a toolbar or toolbox button. |
+| [ImplementedCategories](element-com-implementedcategories.md) | Specifies categories implemented by the class. |
+| [Conversion](element-com-conversion.md) | Specifies the read/write permissions of a class. |
+| [DataFormats](element-com-dataformats.md) | Specifies the default and main data formats supported. |
+| [MiscStatus](element-com-miscstatus.md) | Specifies how to create and display an object. |
+| [Verbs](element-com-verbs.md) | Specifies the verbs to be registered for an application. |
+| [DefaultIcon](element-com-defaulticon.md) | Provides default icon information for iconic presentations of objects. |
+| [ToolboxBitmap32](element-com-toolboxbitmap32.md) | Identifies the module name and resource ID for a 16 x 16 bitmap to use for the face of a toolbar or toolbox button. |
 
 ### Parent elements
 

@@ -5,21 +5,19 @@ description: This extension redirects any writes to a desktop MSIX app's install
 ms.date: 07/07/2020
 ms.topic: reference
 keywords: windows 10, uwp, schema, manifest, desktop, extension 
+no-loc: [Package, Extensions, uap10:Extensions, uap10:InstalledLocationVirtualization]
 ---
 
 # uap10:InstalledLocationVirtualization
 
 Defines an extension for a desktop app in an MSIX package that redirects any writes to the app's installation directory to a location in the [app data](/windows/uwp/design/app-settings/store-and-retrieve-app-data). For more details, see the [remarks](#remarks).
 
-## Element Hierarchy
+## Element hierarchy
 
-[\<Package\>](element-package.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[\<Extensions\>](element-extensions.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;[\<uap10:Extensions\>](element-uap10-extension.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;**\<uap10:InstalledLocationVirtualization\>**
+**[`<Package>`](element-f-package.md)**  
+&nbsp;&nbsp;&nbsp;└─ [`<Extensions>`](element-extensions.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<uap10:Extensions>`](element-uap10-extension.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ **`<uap10:InstalledLocationVirtualization>`**  
 
 ## Syntax
 
@@ -32,7 +30,7 @@ Defines an extension for a desktop app in an MSIX package that redirects any wri
 </uap10:InstalledLocationVirtualization>
 ```
 
-## Attrbutes and elements
+## Attributes and elements
 
 ### Attributes
 
@@ -56,8 +54,7 @@ This extension is intended to be used by desktop apps in an MSIX package that wr
 
 This extension has no effect in a UWP app.
 
-## Example
-
+## Examples
 ```xml
 <?xml
   version="1.0"

@@ -4,6 +4,7 @@ title: uap7:Properties
 keywords: windows 10, uwp, schema, package manifest
 ms.topic: reference
 ms.date: 10/03/2018
+no-loc: [Package, Applications, Application, uap7:Properties]
 ---
 
 # uap7:Properties
@@ -12,13 +13,10 @@ Properties of an application.
 
 ## Element hierarchy
 
-[\<Package\>](element-package.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[\<Applications\>](element-applications.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;[\<Application\>](element-application.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;**\<uap7:Properties\>**
+**[`<Package>`](element-f-package.md)**  
+&nbsp;&nbsp;&nbsp;└─ [`<Applications>`](element-f-applications.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<Application>`](element-f-application.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ **`<uap7:Properties>`**  
 
 ## Syntax
 
@@ -47,7 +45,7 @@ None.
 
 | Parent element | Description |
 |-|-|
-| [Application](element-application.md) | Represents an app that comprises part of or all of the functionality delivered in the package. |
+| [Application](element-f-application.md) | Represents an app that comprises part of or all of the functionality delivered in the package. |
 
 ## Requirements
 

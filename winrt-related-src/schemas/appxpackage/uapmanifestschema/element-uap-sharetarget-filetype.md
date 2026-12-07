@@ -1,0 +1,76 @@
+---
+description: A file type specified as its file type extension (in ShareTarget, FileOpenPicker, or FileSavePicker contexts).
+Search.Product: eADQiWindows 10XVcnh
+title: uap:FileType (in ShareTarget, FileOpenPicker, or FileSavePicker)
+ms.assetid: cc88b643-eb73-4d25-b51c-ebbd1a338c5a
+keywords: windows 10, uwp, schema, package manifest
+ms.topic: reference
+ms.date: 04/05/2017
+no-loc: [Package, Applications, Application, Extensions, uap:Extension, uap:ShareTarget, uap:FileOpenPicker, uap:FileSavePicker, uap:SupportedFileTypes, uap:FileType]
+---
+
+# uap:FileType (in ShareTarget, FileOpenPicker, or FileSavePicker)
+
+A file type specified as its file type extension. It is unique per application in the package and is case sensitive.
+
+## Element hierarchy
+
+**[`<Package>`](element-f-package.md)**  
+&nbsp;&nbsp;&nbsp;└─ [`<Applications>`](element-f-applications.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<Application>`](element-f-application.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<Extensions>`](element-extensions.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<uap:Extension>`](element-uap-extension.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<uap:ShareTarget>`](element-uap-sharetarget.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<uap:FileOpenPicker>`](element-uap-fileopenpicker.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<uap:FileSavePicker>`](element-uap-filesavepicker.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<uap:SupportedFileTypes>`](element-uap-sharetarget-supportedfiletypes.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ **`<uap:FileType>`**
+
+## Syntax
+
+```xml
+<uap:FileType>
+  <!-- A string between 1 and 64 characters in length that must begin with a period ("."), cannot have additional periods, and cannot contain these characters: <, >, :, ", /, \, |, ?, or *. -->
+</uap:FileType>
+```
+
+## Attributes and elements
+
+### Attributes
+
+None.
+
+### Child elements
+
+None.
+
+### Parent elements
+
+| Parent element | Description |
+|-|-|
+| [uap:SupportedFileTypes (type: CT_CharmsSupportedFileTypes)](element-uap-sharetarget-supportedfiletypes.md) | Defines the file types that the app can share. |
+
+## See also
+The following elements have the same name as this one, but different content or attributes:
+
+- **[uap:FileType (type: CT_FTASupportedFileTypes)](element-uap-filetypeassociation-filetype.md)**
+
+## Examples
+
+```xml
+<uap:ShareTarget>
+  <uap:SupportedFileTypes>
+    <uap:FileType>.txt</uap:FileType>
+    <uap:FileType>.html</uap:FileType>
+  </uap:SupportedFileTypes>
+  <uap:DataFormat>Text</uap:DataFormat>
+  <uap:DataFormat>Uri</uap:DataFormat>
+</uap:ShareTarget>
+```
+
+## Requirements
+
+| Item  | Value  |
+|--|--|
+| Namespace | `http://schemas.microsoft.com/appx/manifest/uap/windows10` |
+| **Minimum OS Version** | Windows 10 version 1511 (Build 10586) |

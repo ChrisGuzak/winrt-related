@@ -3,7 +3,8 @@ title: uap10:UpdateActions
 description: Specifies what happens to files in the app's installation directory that are modified, added, or deleted by the app when it's updated to a new version.
 ms.date: 07/07/2020
 ms.topic: reference
-keywords: windows 10, uwp, schema, manifest, desktop, extension 
+keywords: windows 10, uwp, schema, manifest, desktop, extension
+no-loc: [Package, Extensions, uap10:InstalledLocationVirtualization, uap10:UpdateActions]
 ---
 
 # uap10:UpdateActions
@@ -12,15 +13,10 @@ For a desktop app in an MSIX package that uses the [uap10:InstalledLocationVirtu
 
 ## Element hierarchy
 
-[\<Package\>](element-package.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[\<Extensions\>](element-1-extensions.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;**[\uap10:Extension\>](element-uap10-extension.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;[\<uap10:InstalledLocationVirtualization\>](element-uap10-installedlocationvirtualization.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;**\<uap10:UpdateActions\>**
+**[`<Package>`](element-f-package.md)**  
+&nbsp;&nbsp;&nbsp;└─ [`<Extensions>`](element-f-application-extensions.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ [`<uap10:InstalledLocationVirtualization>`](element-uap10-installedlocationvirtualization.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ **`<uap10:UpdateActions>`**  
 
 ## Syntax
 
@@ -31,7 +27,7 @@ For a desktop app in an MSIX package that uses the [uap10:InstalledLocationVirtu
     AddedItems = 'A string that can have one of the following values: "keep" or "reset".' />
 ```
 
-## Attrbutes and elements
+## Attributes and elements
 
 ### Attributes
 
@@ -55,8 +51,7 @@ None
 
 This element can only be used in the context of the [uap10:InstalledLocationVirtualization](element-uap10-installedlocationvirtualization.md) extension. This extension redirects any writes to a desktop MSIX app's installation directory to a location in the [app data](/windows/uwp/design/app-settings/store-and-retrieve-app-data).
 
-## Example
-
+## Examples
 ```xml
 <?xml
     version="1.0"

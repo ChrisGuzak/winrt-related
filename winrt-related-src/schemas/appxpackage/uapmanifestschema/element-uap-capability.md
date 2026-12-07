@@ -6,6 +6,7 @@ ms.assetid: 4c8cea15-094d-4d4e-a1c1-5db78cb78612
 keywords: windows 10, uwp, schema, package manifest
 ms.topic: reference
 ms.date: 04/05/2017
+no-loc: [Package, Capabilities, uap:Capability]
 ---
 
 # uap:Capability (Windows 10)
@@ -14,11 +15,9 @@ Declares a capability required by a package.
 
 ## Element hierarchy
 
-[\<Package\>](element-package.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[\<Capabilities\>](element-capabilities.md)
-
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;**\<uap:Capability\>**
+**[`<Package>`](element-f-package.md)**  
+&nbsp;&nbsp;&nbsp;└─ [`<Capabilities>`](element-f-capabilities.md)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─ **`<uap:Capability>`**  
 
 ## Syntax
 
@@ -42,7 +41,7 @@ None.
 
 | Parent element | Description |
 |-|-|
-| [Capabilities](element-capabilities.md) | Declares the access to protected user resources that the package requires. |
+| [Capabilities](element-f-capabilities.md) | Declares the access to protected user resources that the package requires. |
 
 ## Remarks
 
@@ -50,7 +49,7 @@ The [App capability declarations](/windows/uwp/packaging/app-capability-declarat
 
 ## Examples
 
-Here's an example of a [Capabilities](element-capabilities.md) node.
+Here's an example of a [Capabilities](element-f-capabilities.md) node.
 
 ```xml
 <Capabilities>
